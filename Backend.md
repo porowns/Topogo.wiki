@@ -1,6 +1,6 @@
 Routes
 
-User
+# User
 
 /register
 
@@ -17,3 +17,11 @@ returns : token + profile information
 wants : token
 
 returns : account info
+
+
+# Tasks
+
+/createtask
+
+wants : name, latitude, longitude, creator 
+
